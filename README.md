@@ -1,7 +1,7 @@
 <div align="center">
 
 <p align="center">
-  <img src="./assets/rias-banner.jpg" alt="Rumexus0 Banner" width="100%" />
+  <img src="./assets/rias-banner-v2.jpg" alt="Rumexus0 Banner" width="100%" />
 </p>
 
 <a href="https://github.com/Rumexus0">
