@@ -25,7 +25,7 @@
 I build full-stack web apps, Discord bots, and lightweight Windows desktop tools — focused on clean UX, practical automation, and shipping fast.
 
 - Building **[AdimAdim](https://github.com/Rumexus0/AdimAdim)** — step-by-step problem solver (`Next.js 16` + `FastAPI` + `Gemini`)
-- Maintaining **[riasly.lol](https://github.com/Rumexus0/riasly.lol)** — self-hostable link-in-bio & private file hosting (`Next.js 15` + `Prisma` + `MySQL`)
+- Maintaining **[riasly.lol](https://github.com/Rumexus0/riasly.lol)** — self-hostable link-in-bio & private file hosting (`Next.js 15` + `MySQL`)
 - Developing **[NexusConner](https://github.com/Rumexus0/NexusConner)** — Discord community & music bots with a web dashboard
 - Shipping Windows utilities: **[list-cleaner](https://github.com/Rumexus0/list-cleaner)** (`C#` / `WPF`) and **[kacakdpi](https://github.com/Rumexus0/kacakdpi)** (`PowerShell` GUI)
 
@@ -41,7 +41,6 @@ I build full-stack web apps, Discord bots, and lightweight Windows desktop tools
   <img src="https://img.shields.io/badge/FASTAPI-141210?style=for-the-badge&logo=fastapi&logoColor=f97316" alt="FastAPI" />
   <img src="https://img.shields.io/badge/C%23%20%2F%20WPF-141210?style=for-the-badge&logo=dotnet&logoColor=f97316" alt="C# / WPF" />
   <img src="https://img.shields.io/badge/TAILWIND-141210?style=for-the-badge&logo=tailwindcss&logoColor=f97316" alt="Tailwind" />
-  <img src="https://img.shields.io/badge/PRISMA-141210?style=for-the-badge&logo=prisma&logoColor=f97316" alt="Prisma" />
   <img src="https://img.shields.io/badge/MYSQL-141210?style=for-the-badge&logo=mysql&logoColor=f97316" alt="MySQL" />
   <img src="https://img.shields.io/badge/GIT-141210?style=for-the-badge&logo=git&logoColor=f97316" alt="Git" />
 </p>
