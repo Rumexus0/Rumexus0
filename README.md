@@ -1,5 +1,9 @@
 <div align="center">
 
+<p align="center">
+  <img src="./assets/rias-banner.jpg" alt="Rumexus0 Banner" width="100%" />
+</p>
+
 <a href="https://github.com/Rumexus0">
   <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=30&duration=2800&pause=900&color=F97316&center=true&vCenter=true&width=640&lines=Rumexus0;Full-Stack+%26+Automation+Dev;Discord+Bots+%E2%80%A2+Web+%E2%80%A2+Windows" alt="Typing SVG" />
 </a>
